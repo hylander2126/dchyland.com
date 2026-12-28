@@ -5,19 +5,15 @@ Static site: one HTML file, no build step, no dependencies.
 
 ## Files
 - `index.html` — the whole site (styles inline)
-- `resume.pdf` — add David's resume with this exact filename; the
-  "Download Résumé" button already points to it
+- `docs/David_Hyland_Resume.pdf` — the "Download Résumé" button points
+  here; replace the file under the same name to update it
 - `CNAME` — tells GitHub Pages the custom domain (dchyland.com)
 
 ## Before publishing — fill in the TODOs
 Search `index.html` for `TODO`. Main ones:
 1. About paragraph in David's own words
-2. Graduation year, GPA (if 3.0+)
-3. Real projects (class projects count) — replace the 3 placeholders
-4. Skills trimmed to what he can defend in an interview
-5. Coursework actually taken
-6. LinkedIn URL
-7. Drop in `resume.pdf`
+2. GPA (if 3.0+)
+3. Contact email forwarding
 
 ## Publish on GitHub Pages (free)
 1. Create a repo (e.g. `dchyland.com`) under Steven's GitHub account.
