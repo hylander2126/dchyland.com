@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>David Hyland — Industrial &amp; Systems Engineering</title>
+<meta name="description" content="David Hyland, Industrial &amp; Systems Engineering (IEOR) student at Binghamton University, seeking summer 2027 internships in operations, supply chain, and process improvement.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2300642c'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' fill='white' text-anchor='middle'>D</text></svg>">
+<style>
+  :root{
+    --green:#00642c;        /* Binghamton green */
+    --green-dark:#00451f;
+    --ink:#1a1f1c;
+    --muted:#5a6660;
+    --bg:#fbfbf9;
+    --card:#ffffff;
+    --line:#e4e7e2;
+    --accent:#c8a24a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:var(--green);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+  header{position:sticky;top:0;background:rgba(251,251,249,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+  nav .brand{font-family:Georgia,serif;font-size:1.15rem;font-weight:700;color:var(--ink)}
+  nav .links a{margin-left:22px;color:var(--muted);font-size:.95rem}
+  nav .links a:hover{color:var(--green);text-decoration:none}
+
+  .hero{padding:84px 0 64px;text-align:left}
+  .hero .kicker{color:var(--green);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin-bottom:14px}
+  .hero h1{font-family:Georgia,serif;font-size:clamp(2.4rem,6vw,3.6rem);line-height:1.1;margin-bottom:18px}
+  .hero p.lede{font-size:1.2rem;color:var(--muted);max-width:640px;margin-bottom:30px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:8px;font-weight:600;font-size:.98rem;margin-right:12px;margin-bottom:10px}
+  .btn-primary{background:var(--green);color:#fff}
+  .btn-primary:hover{background:var(--green-dark);text-decoration:none}
+  .btn-ghost{border:1.5px solid var(--green);color:var(--green)}
+  .btn-ghost:hover{background:#eef5f0;text-decoration:none}
+  .status{display:inline-block;background:#eef5f0;color:var(--green-dark);border:1px solid #cfe3d6;padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:600;margin-bottom:26px}
+  .status .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:8px}
+
+  section{padding:52px 0;border-top:1px solid var(--line)}
+  section h2{font-family:Georgia,serif;font-size:1.7rem;margin-bottom:8px}
+  section .sub{color:var(--muted);margin-bottom:28px;max-width:620px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .card h3{font-size:1.05rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+  .card .tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.92rem;font-weight:500}
+
+  ul.course{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px 28px;color:var(--muted)}
+  ul.course li{padding-left:20px;position:relative}
+  ul.course li::before{content:"—";position:absolute;left:0;color:var(--green)}
+
+  .placeholder{border:1.5px dashed #c9cfc7;background:#f4f6f3;color:var(--muted);border-radius:12px;padding:18px 22px;font-size:.95rem}
+  .placeholder strong{color:var(--ink)}
+
+  footer{border-top:1px solid var(--line);padding:40px 0 56px;color:var(--muted);font-size:.95rem}
+  footer .big{font-family:Georgia,serif;font-size:1.5rem;color:var(--ink);margin-bottom:10px}
+  @media(max-width:560px){nav .links{display:none}.hero{padding:56px 0 44px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand">David Hyland</div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="status"><span class="dot"></span>Seeking Summer 2027 Internships</div>
+    <div class="kicker">Industrial &amp; Systems Engineering · Binghamton University</div>
+    <h1>Hi, I'm David.<br>I make systems run better.</h1>
+    <p class="lede">Junior IEOR student at Binghamton University interested in operations, supply chain, and process improvement — using data and optimization to cut waste, cost, and waiting time.</p>
+    <!-- TODO: replace resume.pdf with David's actual resume file -->
+    <a class="btn btn-primary" href="resume.pdf">Download Résumé</a>
+    <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+  </div>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="sub"><!-- TODO: David, make this yours — 3-4 sentences: why IEOR, what kind of problems you like, what you're looking for this summer. -->
+    I'm a junior studying Industrial &amp; Systems Engineering at Binghamton University. I like problems where a small change in how a process is organized produces an outsized improvement — shorter lines, leaner inventory, schedules that actually hold. This summer I'm looking for an internship where I can apply optimization, statistics, and simulation to a real operation.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="tag">Education</div>
+        <h3>Binghamton University</h3>
+        <p>B.S. Industrial &amp; Systems Engineering (IEOR)<br>Class of 2028 <!-- TODO: confirm graduation year --><br><!-- TODO: GPA if 3.0+ --></p>
+      </div>
+      <div class="card">
+        <div class="tag">Interests</div>
+        <h3>Operations &amp; Supply Chain</h3>
+        <p>Process improvement, logistics, inventory &amp; production planning, quality engineering, data-driven decision making.</p>
+      </div>
+      <div class="card">
+        <div class="tag">Availability</div>
+        <h3>Summer 2027</h3>
+        <p>Available for a full-time summer internship. Open to relocation. <!-- TODO: confirm locations / work authorization if relevant --></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="sub">Coursework and independent work. <!-- TODO: replace with David's real projects — class projects count! --></p>
+    <div class="grid">
+      <div class="card">
+        <div class="tag">Placeholder Project</div>
+        <h3>Queueing / Simulation Study</h3>
+        <p>Modeled a service system in simulation software, identified the bottleneck, and tested staffing changes. Result: quantified wait-time reduction. <em>(Swap in a real project.)</em></p>
+      </div>
+      <div class="card">
+        <div class="tag">Placeholder Project</div>
+        <h3>Optimization Model</h3>
+        <p>Built a linear-programming model to minimize cost subject to capacity constraints; ran sensitivity analysis on the binding constraints. <em>(Swap in a real project.)</em></p>
+      </div>
+      <div class="card">
+        <div class="tag">Placeholder Project</div>
+        <h3>Data Analysis</h3>
+        <p>Cleaned and analyzed an operations dataset in Python/Excel; built charts and a short report with recommendations. <em>(Swap in a real project.)</em></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="sub"><!-- TODO: trim to what David can actually defend in an interview. --></p>
+    <div class="skills">
+      <span class="skill">Excel</span>
+      <span class="skill">Python</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Statistics</span>
+      <span class="skill">Linear Programming</span>
+      <span class="skill">Simulation</span>
+      <span class="skill">Process Mapping</span>
+      <span class="skill">Lean / Six Sigma</span>
+      <span class="skill">Data Visualization</span>
+    </div>
+
+    <h2 style="margin-top:44px">Relevant Coursework</h2>
+    <p class="sub"><!-- TODO: adjust to courses actually taken. --></p>
+    <ul class="course">
+      <li>Operations Research</li>
+      <li>Probability &amp; Statistics</li>
+      <li>Engineering Economics</li>
+      <li>Production Planning &amp; Control</li>
+      <li>Quality Engineering</li>
+      <li>Facilities Planning</li>
+      <li>Simulation Modeling</li>
+      <li>Supply Chain Management</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="sub">The fastest way to reach me:</p>
+    <div class="placeholder">
+      <strong>david@dchyland.com</strong> <!-- TODO: set up forwarding at Namecheap, or swap in David's real email --><br>
+      LinkedIn: <!-- TODO: add David's LinkedIn URL --> linkedin.com/in/your-profile
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="big">David Hyland</div>
+    <p>Industrial &amp; Systems Engineering · Binghamton University<br>
+    © 2026 David Hyland · dchyland.com</p>
+  </div>
+</footer>
+
+</body>
+</html>
